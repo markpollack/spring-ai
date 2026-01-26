@@ -13,7 +13,7 @@ jobs:
   update-dashboard:
     name: Update Ecosystem CI Dashboard
     runs-on: ubuntu-latest
-    if: ${{ github.repository == 'spring-projects/spring-ai' }}
+    if: ${{ github.repository == 'spring-projects/spring-ai' || github.repository == 'markpollack/spring-ai' }}
     steps:
       - name: Checkout source code
         uses: actions/checkout@v4
